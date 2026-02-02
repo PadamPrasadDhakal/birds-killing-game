@@ -2,3 +2,4 @@ opencv-python==4.8.1.78
 mediapipe==0.10.9
 numpy==1.24.4
 playsound==1.2.2
+pygame==2.5.2
